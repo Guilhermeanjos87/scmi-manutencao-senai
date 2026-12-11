@@ -17,3 +17,8 @@ scmi-manutencao-senai/
 ├── .gitignore
 ├── main.py                      # Interface gráfica (Tkinter)
 └── README.md
+```
+## Equipe de Desenvolvimento (SENAI)
+
+* **Integrante 1 (Back-end e Dados):** Guilherme Anjos e Daniel
+* **Integrante 2 (Front-end e Interface):** Bruno
